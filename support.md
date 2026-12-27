@@ -1,10 +1,6 @@
 # PhoneAware Support
 
-Thanks for using PhoneAware.
-
-If you need help, have a question, or want to report a bug, contact:
-
-hello@prodottopeak.com
+For help with [PhoneAware](/phoneaware/), email [hello@prodottopeak.com](mailto:hello@prodottopeak.com?subject=PhoneAware%20support). Include your device and system version. Leave out personal Screen Time details.
 
 ## Common Topics
 
@@ -14,7 +10,7 @@ PhoneAware uses Apple’s Screen Time technology to show usage insights and supp
 
 If data is not appearing:
 
-- Open iPhone Settings
+- Open Settings on your iPhone or iPad
 - Make sure Screen Time access is enabled for PhoneAware
 - Reopen PhoneAware
 

@@ -10,8 +10,10 @@ defaults:
   - scope:
       path: support.md
     values:
-      title: PhoneAware Support
+      title: Screen Time and app limit support
+      description: Troubleshoot Screen Time access, daily limits and Mindful Pause shortcuts on iPhone and iPad, or contact PhoneAware support.
   - scope:
       path: privacy.md
     values:
-      title: PhoneAware Privacy Policy
+      title: Privacy policy
+      description: Read how PhoneAware handles Screen Time information, app limits and data stored on your device.
